@@ -1,0 +1,5 @@
+test_number,query,expected_result,actual_result,similarity_score,status
+1,Which workshop teaches chatbots and natural language processing?,Artificial Intelligence Applications,Artificial Intelligence Applications,0.5624,PASS
+2,How can I study business information and prepare reports?,Data Analytics with Excel,Data Analytics with Excel,0.4018,PASS
+3,Learn to create web pages with structure and styling.,Modern Web Development,Modern Web Development,0.6218,PASS
+4,Underwater basket weaving and ocean gardening.,NO RELEVANT RESULT,NO RELEVANT RESULT,0.17,PASS
